@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/docker/" />
+  <Folder Name="/docs/" />
+  <Folder Name="/scripts/" />
+  <Folder Name="/src/">
+    <Project Path="src/ExceptionHandling.Api/ExceptionHandling.Api.csproj" />
+    <Project Path="src/ExceptionHandling.Domain/ExceptionHandling.Domain.csproj" />
+  </Folder>
+</Solution>
